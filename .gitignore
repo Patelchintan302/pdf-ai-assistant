@@ -1,0 +1,27 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Streamlit config/cache
+.streamlit/
+
+# Local Data and Vector Store
+data/
+vector_store/
+
+# Environment Variables & Secrets
+.env
+.env.local
+
+# OS Files
+.DS_Store
+Thumbs.db
